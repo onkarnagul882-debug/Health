@@ -122,7 +122,7 @@ const containerVariants = {
 
 const itemVariants = {
   hidden: { opacity: 0, y: 24 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.4, 0.25, 1] } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.4, 0.25, 1] as const } },
 }
 
 const counterVariants = {
@@ -681,7 +681,7 @@ export default function Dashboard() {
                         initial={{ width: 0 }}
                         whileInView={{ width: `${occupancyPct}%` }}
                         viewport={{ once: true }}
-                        transition={{ duration: 1, delay: idx * 0.08, ease: [0.25, 0.4, 0.25, 1] }}
+                        transition={{ duration: 1, delay: idx * 0.08, ease: [0.25, 0.4, 0.25, 1] as const }}
                         className={cn(
                           'h-full rounded-full transition-all duration-500',
                           occupancyPct > 85 ? 'bg-gradient-to-r from-red-500 to-red-400' : occupancyPct > 65 ? 'bg-gradient-to-r from-amber-500 to-amber-400' : 'bg-gradient-to-r from-emerald-500 to-emerald-400'
