@@ -53,7 +53,7 @@ function PulseRing({ delay = 0, size = 280 }: { delay?: number; size?: number })
       style={{ width: size, height: size, left: '50%', top: '50%', marginLeft: -size / 2, marginTop: -size / 2 }}
       initial={{ scale: 0.8, opacity: 0.5 }}
       animate={{ scale: [0.8, 2.2, 0.8], opacity: [0.5, 0, 0.5] }}
-      transition={{ duration: 2.8, repeat: Infinity, ease: 'easeOut', delay }}
+      transition={{ duration: 2.8, repeat: Infinity, ease: 'easeOut' as const, delay }}
     />
   )
 }

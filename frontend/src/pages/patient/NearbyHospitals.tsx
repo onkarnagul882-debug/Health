@@ -334,7 +334,7 @@ export default function NearbyHospitals() {
                             initial={{ width: 0 }}
                             whileInView={{ width: `${Math.min((bed.value / Math.max(bed.max, 1)) * 100, 100)}%` }}
                             viewport={{ once: true }}
-                            transition={{ duration: 0.8, ease: 'easeOut' }}
+                            transition={{ duration: 0.8, ease: 'easeOut' as const }}
                             className={cn('h-full rounded-full', bed.color)}
                           />
                         </div>

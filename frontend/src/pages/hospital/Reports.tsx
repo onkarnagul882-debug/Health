@@ -178,7 +178,7 @@ export default function HospitalReports() {
                   <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
                   <XAxis dataKey="month" tick={{ fill: '#888', fontSize: 12 }} />
                   <YAxis tick={{ fill: '#888', fontSize: 12 }} tickFormatter={formatCurrency} />
-                  <Tooltip contentStyle={{ background: 'rgba(255,255,255,0.9)', backdropFilter: 'blur(12px)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: '12px' }} formatter={(v: number) => formatCurrency(v)} />
+                  <Tooltip contentStyle={{ background: 'rgba(255,255,255,0.9)', backdropFilter: 'blur(12px)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: '12px' }} formatter={(v: any) => formatCurrency(v)} />
                   <Area type="monotone" dataKey="revenue" stroke="#2563EB" fill="url(#revGrad)" strokeWidth={2} />
                   <Area type="monotone" dataKey="expenses" stroke="#EF4444" fill="url(#expGrad)" strokeWidth={2} />
                 </AreaChart>

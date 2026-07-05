@@ -78,7 +78,7 @@ function CircularScore({ score, size = 64 }: { score: number; size?: number }) {
           strokeDasharray={circumference}
           initial={{ strokeDashoffset: circumference }}
           animate={{ strokeDashoffset: offset }}
-          transition={{ duration: 1.8, ease: 'easeOut', delay: 0.3 }}
+          transition={{ duration: 1.8, ease: 'easeOut' as const, delay: 0.3 }}
         />
       </svg>
       <span className="absolute text-xs font-black" style={{ color }}>{score}</span>
@@ -101,7 +101,7 @@ function ScoreBar({ label, value, max, icon: Icon, color }: { label: string; val
         <motion.div
           initial={{ width: 0 }}
           animate={{ width: `${pct}%` }}
-          transition={{ duration: 1.2, delay: 0.4, ease: 'easeOut' }}
+          transition={{ duration: 1.2, delay: 0.4, ease: 'easeOut' as const }}
           className="absolute inset-y-0 left-0 rounded-full shadow-lg"
           style={{ backgroundColor: color, boxShadow: `0 0 8px ${color}40` }}
         />
@@ -338,7 +338,7 @@ export default function AIRecommendation() {
                         <motion.div
                           initial={{ width: 0 }}
                           animate={{ width: '85%' }}
-                          transition={{ duration: 1.8, ease: 'easeOut' }}
+                          transition={{ duration: 1.8, ease: 'easeOut' as const }}
                           className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-emerald-500 via-yellow-500 via-orange-500 to-red-500 shadow-lg shadow-red-500/20"
                         />
                       </div>

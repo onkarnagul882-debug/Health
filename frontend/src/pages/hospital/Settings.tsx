@@ -1,4 +1,4 @@
-﻿import { useState } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import {
   Building2, Bell, Shield, CreditCard, Users, Truck, Stethoscope, AlertTriangle, Save, RotateCcw,
@@ -88,7 +88,7 @@ export default function HospitalSettings() {
                     <p className="text-sm font-medium">{dept.name}</p>
                     <p className="text-[10px] text-muted-foreground">{dept.description}</p>
                   </div>
-                  <Switch checked={deptToggles[dept.id] ?? false} onCheckedChange={(v) => setDeptToggles(p => ({ ...p, [dept.id]: v }))} />
+                  <Switch checked={deptToggles[dept.id] ?? false} onChange={(e) => setDeptToggles(p => ({ ...p, [dept.id]: e.target.checked }))} />
                 </div>
               ))}
             </CardContent>
@@ -111,7 +111,7 @@ export default function HospitalSettings() {
                     <p className="text-sm font-medium">{fac.name}</p>
                     <Badge variant={facToggles[fac.id] ? 'success' : 'secondary'} size="sm" className="mt-0.5">{facToggles[fac.id] ? 'Active' : 'Inactive'}</Badge>
                   </div>
-                  <Switch checked={facToggles[fac.id] ?? false} onCheckedChange={(v) => setFacToggles(p => ({ ...p, [fac.id]: v }))} />
+                  <Switch checked={facToggles[fac.id] ?? false} onChange={(e) => setFacToggles(p => ({ ...p, [fac.id]: e.target.checked }))} />
                 </div>
               ))}
             </CardContent>
@@ -160,7 +160,7 @@ export default function HospitalSettings() {
                 <div key={idx} className="flex items-center justify-between p-3 rounded-xl bg-white/20 dark:bg-white/[0.02] border border-white/5">
                   <span className="text-sm font-medium">{b.type}</span>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs text-muted-foreground">₹</span>
+                    <span className="text-xs text-muted-foreground">?</span>
                     <Input className="w-28 h-8 text-sm text-right" defaultValue={b.price} />
                     <span className="text-xs text-muted-foreground">/day</span>
                   </div>

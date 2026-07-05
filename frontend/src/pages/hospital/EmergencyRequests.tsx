@@ -146,7 +146,7 @@ export default function HospitalEmergencyRequests() {
                                 {req.assignedDoctor && (
                                   <div className="flex items-center gap-2 p-2 rounded-lg bg-white/20 dark:bg-white/[0.02] text-sm">
                                     <Stethoscope className="h-4 w-4 text-emerald-500" />
-                                    <span>Assigned: Dr. {req.assignedDoctor}</span>
+                                    <span>Assigned: Dr. {typeof req.assignedDoctor === 'object' ? req.assignedDoctor.name : req.assignedDoctor}</span>
                                   </div>
                                 )}
                               </div>

@@ -496,7 +496,7 @@ export default function HospitalDetails() {
                         initial={{ width: 0 }}
                         whileInView={{ width: `${pct}%` }}
                         viewport={{ once: true }}
-                        transition={{ duration: 1, ease: 'easeOut' }}
+                        transition={{ duration: 1, ease: 'easeOut' as const }}
                         className={cn(
                           'h-full rounded-full transition-all',
                           pct > 50 ? 'bg-gradient-to-r from-emerald-500 to-green-400' : pct > 25 ? 'bg-gradient-to-r from-amber-500 to-yellow-400' : 'bg-gradient-to-r from-red-500 to-rose-400'
@@ -612,7 +612,7 @@ export default function HospitalDetails() {
                       initial={{ width: 0 }}
                       whileInView={{ width: `${wt.pct}%` }}
                       viewport={{ once: true }}
-                      transition={{ duration: 1.2, delay: 0.2, ease: 'easeOut' }}
+                      transition={{ duration: 1.2, delay: 0.2, ease: 'easeOut' as const }}
                       className={cn('h-full rounded-full', wt.color)}
                     />
                   </div>

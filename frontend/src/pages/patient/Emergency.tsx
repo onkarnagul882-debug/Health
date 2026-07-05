@@ -81,7 +81,7 @@ function PulseRing({ delay = 0, className }: { delay?: number; className?: strin
       className={cn('absolute inset-0 rounded-full border-2 border-red-500/40', className)}
       initial={{ scale: 1, opacity: 0.6 }}
       animate={{ scale: [1, 1.8, 1], opacity: [0.6, 0, 0.6] }}
-      transition={{ duration: 2.5, repeat: Infinity, ease: 'easeOut', delay }}
+      transition={{ duration: 2.5, repeat: Infinity, ease: 'easeOut' as const, delay }}
     />
   )
 }

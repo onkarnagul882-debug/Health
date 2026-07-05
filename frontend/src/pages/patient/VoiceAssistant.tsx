@@ -311,17 +311,17 @@ export default function VoiceAssistant() {
                 <motion.span
                   className="absolute inset-0 rounded-full bg-red-500/30"
                   animate={{ scale: [1, 1.4, 1], opacity: [0.4, 0, 0.4] }}
-                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' }}
+                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' as const }}
                 />
                 <motion.span
                   className="absolute inset-4 rounded-full bg-red-500/20"
                   animate={{ scale: [1, 1.4, 1], opacity: [0.4, 0, 0.4] }}
-                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut', delay: 0.5 }}
+                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' as const, delay: 0.5 }}
                 />
                 <motion.span
                   className="absolute inset-8 rounded-full bg-red-500/10"
                   animate={{ scale: [1, 1.4, 1], opacity: [0.4, 0, 0.4] }}
-                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut', delay: 1 }}
+                  transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' as const, delay: 1 }}
                 />
               </>
             )}
